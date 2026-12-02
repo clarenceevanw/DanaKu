@@ -33,4 +33,17 @@
     <string name="recent_transactions">Transaksi Terbaru</string>
     <string name="view_all">Lihat Semua</string>
     <string name="title_transactions">Transaksi</string>
+    <string name="title_transactions_tab">Transaksi</string>
+    <string name="search_transactions_hint">Cari judul atau kategori…</string>
+    <string name="filter_all_types">Semua Tipe</string>
+    <string name="filter_all_categories">Semua Kategori</string>
+    <string name="sort_newest">Terbaru</string>
+    <string name="sort_oldest">Terlama</string>
+    <string name="sort_highest">Nominal Terbesar</string>
+    <string name="sort_lowest">Nominal Terkecil</string>
+    <string name="title_report">Laporan</string>
+    <string name="monthly_report_title">Ringkasan Bulanan</string>
+    <string name="net_cashflow_label">Selisih Bersih</string>
+    <string name="top_categories_label">Rincian per Kategori</string>
+    <string name="empty_report_month">Belum ada transaksi di bulan ini</string>
 </resources>
