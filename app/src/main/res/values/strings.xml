@@ -3,7 +3,7 @@
     <string name="title_home">Beranda</string>
     <string name="title_income">Pemasukan</string>
     <string name="title_expense">Pengeluaran</string>
-    <string name="title_category">Master Kategori</string>
+    <string name="title_category">Kategori</string>
     <string name="empty_categories">Belum ada kategori</string>
     <string name="action_add">Tambah</string>
     <string name="action_edit">Ubah</string>
@@ -25,4 +25,12 @@
     <string name="delete_transaction_message">Apakah Anda yakin ingin menghapus transaksi ini?</string>
     <string name="amount_greater_than_zero">Nominal harus lebih dari 0.</string>
     <string name="no_category_available">Belum ada kategori untuk tipe ini. Buat terlebih dahulu di tab Master Kategori.</string>
+    <string name="welcome_back">Selamat datang,</string>
+    <string name="total_balance_label">Total Saldo</string>
+    <string name="financial_summary_label">Ringkasan Keuangan</string>
+    <string name="total_income_label">Total Pemasukan</string>
+    <string name="total_expense_label">Total Pengeluaran</string>
+    <string name="recent_transactions">Transaksi Terbaru</string>
+    <string name="view_all">Lihat Semua</string>
+    <string name="title_transactions">Transaksi</string>
 </resources>
