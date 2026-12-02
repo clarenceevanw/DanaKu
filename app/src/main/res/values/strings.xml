@@ -17,4 +17,12 @@
     <string name="delete_category_blocked_message">Kategori ini tidak dapat dihapus karena masih digunakan oleh transaksi.</string>
     <string name="category_already_exists">Kategori dengan nama ini sudah ada.</string>
     <string name="field_required">Field ini wajib diisi.</string>
+    <string name="empty_transactions">Belum ada transaksi</string>
+    <string name="transaction_title_hint">Judul / Catatan (mis: Gaji, Nasi Padang)</string>
+    <string name="transaction_amount_hint">Nominal (Rp)</string>
+    <string name="transaction_category_hint">Pilih Kategori</string>
+    <string name="transaction_date_hint">Pilih Tanggal</string>
+    <string name="delete_transaction_message">Apakah Anda yakin ingin menghapus transaksi ini?</string>
+    <string name="amount_greater_than_zero">Nominal harus lebih dari 0.</string>
+    <string name="no_category_available">Belum ada kategori untuk tipe ini. Buat terlebih dahulu di tab Master Kategori.</string>
 </resources>

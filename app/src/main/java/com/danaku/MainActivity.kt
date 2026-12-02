@@ -45,10 +45,12 @@ class MainActivity : AppCompatActivity() {
                 }
                 R.id.nav_income -> {
                     binding.toolbar.setTitle(R.string.title_income)
+                    loadFragment(TransactionFragment.newInstance(TransactionType.INCOME))
                     true
                 }
                 R.id.nav_expense -> {
                     binding.toolbar.setTitle(R.string.title_expense)
+                    loadFragment(TransactionFragment.newInstance(TransactionType.EXPENSE))
                     true
                 }
                 else -> false
