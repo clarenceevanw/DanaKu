@@ -15,11 +15,39 @@
         android:textSize="18sp"
         android:textStyle="bold" />
 
+    <!-- Pilih Tipe Transaksi: Pemasukan / Pengeluaran -->
+    <RadioGroup
+        android:id="@+id/rgTransactionType"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:orientation="horizontal">
+
+        <RadioButton
+            android:id="@+id/rbIncome"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:buttonTint="@color/neon_green"
+            android:text="@string/title_income"
+            android:textColor="@color/text_primary" />
+
+        <RadioButton
+            android:id="@+id/rbExpense"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:buttonTint="@color/expense_red"
+            android:checked="true"
+            android:text="@string/title_expense"
+            android:textColor="@color/text_primary" />
+    </RadioGroup>
+
     <EditText
         android:id="@+id/etTitle"
         android:layout_width="match_parent"
         android:layout_height="50dp"
-        android:layout_marginTop="16dp"
+        android:layout_marginTop="12dp"
         android:background="@drawable/bg_input_field"
         android:hint="@string/transaction_title_hint"
         android:inputType="textCapSentences"
