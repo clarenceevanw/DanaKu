@@ -36,13 +36,13 @@ class CategoryAdapter(
             binding.tvCategoryName.text = category.name
 
             if (category.type == TransactionType.INCOME) {
-                binding.tvCategoryTypeBadge.text = context.getString(R.string.title_income)
-                binding.tvCategoryTypeBadge.setTextColor(ContextCompat.getColor(context, R.color.neon_green))
-                binding.tvCategoryTypeBadge.setBackgroundColor(ContextCompat.getColor(context, R.color.income_green_badge_bg))
+                binding.ivCategoryIcon.setImageResource(R.drawable.ic_income)
+                binding.ivCategoryIcon.setBackgroundResource(R.drawable.bg_icon_circle_income)
+                binding.ivCategoryIcon.setColorFilter(ContextCompat.getColor(context, R.color.neon_green))
             } else {
-                binding.tvCategoryTypeBadge.text = context.getString(R.string.title_expense)
-                binding.tvCategoryTypeBadge.setTextColor(ContextCompat.getColor(context, R.color.expense_red))
-                binding.tvCategoryTypeBadge.setBackgroundColor(ContextCompat.getColor(context, R.color.expense_red_badge_bg))
+                binding.ivCategoryIcon.setImageResource(R.drawable.ic_expense)
+                binding.ivCategoryIcon.setBackgroundResource(R.drawable.bg_icon_circle_expense)
+                binding.ivCategoryIcon.setColorFilter(ContextCompat.getColor(context, R.color.expense_red))
             }
 
             binding.btnEdit.setOnClickListener { onEditClick(category) }
