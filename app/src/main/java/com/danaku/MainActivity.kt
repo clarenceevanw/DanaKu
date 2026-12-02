@@ -28,29 +28,37 @@ class MainActivity : AppCompatActivity() {
         storage = FinanceStorage(this)
 
         setupNavigation()
+
+        if (savedInstanceState == null) {
+            selectTab(R.id.nav_home)
+        }
+    }
+
+    fun selectTab(itemId: Int) {
+        binding.bottomNav.selectedItemId = itemId
     }
 
     private fun setupNavigation() {
         binding.bottomNav.setOnItemSelectedListener { item ->
             when (item.itemId) {
                 R.id.nav_home -> {
-                    binding.toolbar.setTitle(R.string.app_name)
+                    binding.tvToolbarTitle.setText(R.string.app_name)
                     loadFragment(HomeFragment())
                     true
                 }
+                R.id.nav_transactions -> {
+                    binding.tvToolbarTitle.setText(R.string.title_transactions)
+                    loadFragment(AllTransactionsFragment())
+                    true
+                }
+                R.id.nav_report -> {
+                    binding.tvToolbarTitle.setText(R.string.title_report)
+                    loadFragment(ReportFragment())
+                    true
+                }
                 R.id.nav_category -> {
-                    binding.toolbar.setTitle(R.string.title_category)
+                    binding.tvToolbarTitle.setText(R.string.title_category)
                     loadFragment(CategoryFragment())
-                    true
-                }
-                R.id.nav_income -> {
-                    binding.toolbar.setTitle(R.string.title_income)
-                    loadFragment(TransactionFragment.newInstance(TransactionType.INCOME))
-                    true
-                }
-                R.id.nav_expense -> {
-                    binding.toolbar.setTitle(R.string.title_expense)
-                    loadFragment(TransactionFragment.newInstance(TransactionType.EXPENSE))
                     true
                 }
                 else -> false
