@@ -6,14 +6,14 @@
         android:title="@string/title_home" />
 
     <item
-        android:id="@+id/nav_income"
-        android:icon="@drawable/ic_income"
-        android:title="@string/title_income" />
+        android:id="@+id/nav_transactions"
+        android:icon="@drawable/ic_receipt"
+        android:title="@string/title_transactions_tab" />
 
     <item
-        android:id="@+id/nav_expense"
-        android:icon="@drawable/ic_expense"
-        android:title="@string/title_expense" />
+        android:id="@+id/nav_report"
+        android:icon="@drawable/ic_report"
+        android:title="@string/title_report" />
 
     <item
         android:id="@+id/nav_category"
